@@ -22,7 +22,7 @@ Following are some quick results
     Abstention: 5/5 correct on negatives; 2 wrong abstentions on answerable queries (q03, q24)
 
 B finds the right code about as well as A, and loses at the answer step
-    ![Per-query NDCG@10 difference, Helmsman minus reflex baseline, sorted](Helmsman%20minus%20Reflex%20RAG%2C%20perquery%2C%20sorted.png)
+    ![Per-query NDCG@10 difference, Helmsman minus reflex baseline, sorted](figures/Helmsman%20minus%20Reflex%20RAG%2C%20perquery%2C%20sorted.png)
 
 ## Repository Map
 
