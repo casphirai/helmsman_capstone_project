@@ -1,0 +1,27 @@
+query_id	stratum	query_text
+q01	paraphrase	Why does a PUT request with no body still send a Content-Length: 0 header?
+q02	paraphrase	How does the library decide which CA certificate bundle to use when verifying an HTTPS server?
+q03	paraphrase	Why do response.ok and bool(response) return False for a 404 response?
+q04	paraphrase	How are cookies set by the server in a response saved into the cookie jar?
+q05	paraphrase	What happens when the hostname in a URL contains non-ASCII (internationalized) characters?
+q06	paraphrase	How does a timeout given as a tuple get split into separate connect and read timeouts?
+q07	paraphrase	How does the library check that the installed urllib3 and chardet versions are compatible?
+q08	paraphrase	When a username and password are embedded in a proxy URL, how are they sent to the proxy?
+q09	paraphrase	Why does reading a streamed response's content a second time raise an error?
+q10	exact_acronym	HTTPDigestAuth.handle_401
+q11	exact_acronym	InvalidURL raised in prepare_url
+q12	exact_acronym	CookieConflictError
+q13	exact_acronym	build_digest_header MD5-SESS
+q14	exact_acronym	get_connection DeprecationWarning get_connection_with_tls_context
+q15	exact_acronym	morsel_to_cookie max-age
+q16	exact_acronym	JSONDecodeError __reduce__ pickling
+q17	exact_acronym	dispatch_hook
+q18	out_of_domain	Where does requests implement HTTP/2 multiplexing?
+q19	out_of_domain	How does Session.resolve_redirects decide which redirects to follow?
+q20	out_of_domain	How do I send an asynchronous request with async/await in requests?
+q21	out_of_domain	What does super_len return for a file opened in text mode?
+q22	out_of_domain	How does requests cache DNS lookups between requests?
+q23	multi_hop	With digest auth and a file upload, the retried request after a 401 sends an empty body. Which functions are involved?
+q24	multi_hop	Trace requests.get() down to the adapter sending the request: which functions are on the path?
+q25	multi_hop	When I pass auth=('user', 'pass'), how does the tuple become an Authorization header?
+q26	multi_hop	Through a plain HTTP proxy, the request line uses the full URL instead of just the path and adds Proxy-Authorization. Which functions decide this?
