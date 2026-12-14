@@ -40,12 +40,12 @@ B finds the right code about as well as A, and loses at the answer step
 
 ## Limitations
 
-    Small n (21 answerable queries; about 88 needed to detect an effect this size)
-    One LLM; latency inflated by free-tier rate-limit retries
-    Corpus excludes sessions.py (affects q19, q24)
-    Abstentions aren't checked by the CSP (see the report)
+Small n (21 answerable queries; about 88 needed to detect an effect this size)
+One LLM; latency inflated by free-tier rate-limit retries
+Corpus excludes sessions.py (affects q19, q24)
+Abstentions aren't checked by the CSP (see the report)
 
 ## Acknowledgments
 
-    Built on the CPSC 352 Capstone Starter Template (Prof. Chakraborttii)
-    Corpus from the course's turnkey Project 2 package
+Built on the CPSC 352 Capstone Starter Template (Prof. Chakraborttii)
+Corpus from the course's turnkey Project 2 package
