@@ -26,17 +26,17 @@ B finds the right code about as well as A, and loses at the answer step
 
 ## Repository Map
 
-- 'notebook/': the main Jupyter Notebook with outputs and cells.
-- 'data/': queries.tsv, qrels.tsv, and the corpus JSON
-- 'logs/': logs_A.jsonl, logs_B.jsonl, helmsman_steps.jsonl
-- 'figures/': image outputs from notebook
-- 'report/': report pdf
+- `notebook/`: the main Jupyter Notebook with outputs and cells.
+- `data/`: queries.tsv, qrels.tsv, and the corpus JSON
+- `logs/`: logs_A.jsonl, logs_B.jsonl, helmsman_steps.jsonl
+- `figures/`: image outputs from notebook
+- `report/`: report pdf
 
 ## How to Run
 
 - Open the notebook in Google Colab
 - Get a free Gemini API key from Google AI Studio and add it in Colab Screts as 'GEMINI_API_KEY'
-- Put the corpus (and the logs, to skip the run) in 'My Drive/cpsc352finalfiles'
+- Put the corpus (and the logs, to skip the run) in `My Drive/cpsc352finalfiles`
 - Run the cells in order
 - Warning: the 26-query run cell resumes from existing logs; delete the logs to rerun from scratch (about 200 Gemini requests; results will differ slightly)
 - Model used: Gemini 3.5 Flash Lite
